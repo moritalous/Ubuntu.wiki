@@ -25,3 +25,9 @@ sudo apt-get install langhage-pack-ja
 sudo dpkg-reconfigure locales
 sudo apt-get install fonts-takao-gothic language-selector-gnome ibus-mozc
 ````
+
+* Dockerのインストール
+````
+curl -sSL https://get.docker.com/ubuntu/ | sudo sh
+````
+
